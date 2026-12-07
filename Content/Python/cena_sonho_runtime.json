@@ -1,0 +1,1411 @@
+{
+  "rooms": {
+    "QuartoGemeas": {
+      "size": [
+        256,
+        256
+      ],
+      "bounds": [
+        25,
+        60,
+        231,
+        219
+      ],
+      "blocks": [
+        [
+          23,
+          59,
+          56,
+          135
+        ],
+        [
+          198,
+          59,
+          235,
+          135
+        ],
+        [
+          87,
+          54,
+          169,
+          91
+        ],
+        [
+          23,
+          150,
+          40,
+          219
+        ],
+        [
+          58,
+          67,
+          79,
+          91
+        ],
+        [
+          177,
+          67,
+          197,
+          91
+        ]
+      ],
+      "doors": [
+        [
+          128,
+          215,
+          "Sala",
+          259,
+          89
+        ]
+      ],
+      "items": [
+        [
+          70,
+          114,
+          "Camas"
+        ],
+        [
+          185,
+          108,
+          "Urso"
+        ],
+        [
+          128,
+          98,
+          "Desenhos"
+        ],
+        [
+          113,
+          99,
+          "Estudos"
+        ],
+        [
+          65,
+          100,
+          "Luminaria"
+        ],
+        [
+          201,
+          122,
+          "CamaRoxa"
+        ],
+        [
+          40,
+          185,
+          "EstanteQuarto"
+        ],
+        [
+          187,
+          98,
+          "LuzRoxa"
+        ],
+        [
+          192,
+          110,
+          "UrsoRoxo"
+        ],
+        [
+          72,
+          133,
+          "Tapetinhos"
+        ]
+      ]
+    },
+    "Sala": {
+      "size": [
+        320,
+        256
+      ],
+      "bounds": [
+        25,
+        50,
+        294,
+        226
+      ],
+      "blocks": [
+        [
+          127,
+          62,
+          188,
+          96
+        ],
+        [
+          89,
+          128,
+          116,
+          151
+        ],
+        [
+          139,
+          121,
+          184,
+          151
+        ],
+        [
+          128,
+          162,
+          196,
+          198
+        ],
+        [
+          211,
+          133,
+          229,
+          153
+        ],
+        [
+          24,
+          94,
+          43,
+          166
+        ],
+        [
+          277,
+          99,
+          296,
+          165
+        ],
+        [
+          53,
+          50,
+          76,
+          67
+        ],
+        [
+          200,
+          50,
+          223,
+          67
+        ],
+        [
+          248,
+          50,
+          271,
+          67
+        ]
+      ],
+      "doors": [
+        [
+          63,
+          72,
+          "QuartoPais",
+          126,
+          211
+        ],
+        [
+          211,
+          72,
+          "Banheiro",
+          128,
+          221
+        ],
+        [
+          259,
+          72,
+          "QuartoGemeas",
+          128,
+          199
+        ],
+        [
+          29,
+          190,
+          "Cozinha",
+          128,
+          205
+        ]
+      ],
+      "items": [
+        [
+          158,
+          103,
+          "FotoSala"
+        ],
+        [
+          104,
+          79,
+          "Relogio"
+        ],
+        [
+          160,
+          138,
+          "Tapete"
+        ],
+        [
+          161,
+          202,
+          "Sofa"
+        ],
+        [
+          101,
+          160,
+          "Poltrona"
+        ],
+        [
+          162,
+          159,
+          "MesaCentro"
+        ],
+        [
+          221,
+          162,
+          "MesinhaSala"
+        ],
+        [
+          49,
+          130,
+          "EstanteSala"
+        ],
+        [
+          270,
+          142,
+          "EstanteDireita"
+        ],
+        [
+          275,
+          88,
+          "PlantaSala"
+        ],
+        [
+          184,
+          104,
+          "VasosSala"
+        ],
+        [
+          160,
+          219,
+          "JanelaSala"
+        ]
+      ],
+      "walk_areas": [
+        [
+          25,
+          60,
+          294,
+          226
+        ],
+        [
+          53,
+          50,
+          76,
+          90
+        ],
+        [
+          200,
+          50,
+          223,
+          90
+        ],
+        [
+          248,
+          50,
+          271,
+          90
+        ]
+      ]
+    },
+    "QuartoPais": {
+      "size": [
+        256,
+        256
+      ],
+      "bounds": [
+        26,
+        86,
+        229,
+        216
+      ],
+      "blocks": [
+        [
+          28,
+          40,
+          72,
+          95
+        ],
+        [
+          103,
+          61,
+          153,
+          139
+        ],
+        [
+          82,
+          61,
+          101,
+          91
+        ],
+        [
+          154,
+          62,
+          177,
+          93
+        ],
+        [
+          204,
+          99,
+          233,
+          143
+        ],
+        [
+          207,
+          183,
+          232,
+          211
+        ]
+      ],
+      "doors": [
+        [
+          125,
+          213,
+          "Sala",
+          64,
+          89
+        ]
+      ],
+      "items": [
+        [
+          128,
+          149,
+          "CamaPais"
+        ],
+        [
+          184,
+          70,
+          "PortaRetrato"
+        ],
+        [
+          57,
+          100,
+          "GuardaRoupa"
+        ],
+        [
+          88,
+          93,
+          "CriadoMudo"
+        ],
+        [
+          197,
+          126,
+          "ComodaPais"
+        ],
+        [
+          197,
+          198,
+          "PlantaPais"
+        ],
+        [
+          167,
+          103,
+          "FloresPais"
+        ],
+        [
+          91,
+          103,
+          "AbajurPais"
+        ],
+        [
+          97,
+          150,
+          "TapetePais"
+        ]
+      ]
+    },
+    "Cozinha": {
+      "size": [
+        256,
+        256
+      ],
+      "bounds": [
+        25,
+        69,
+        230,
+        226
+      ],
+      "blocks": [
+        [
+          25,
+          34,
+          49,
+          86
+        ],
+        [
+          49,
+          33,
+          87,
+          86
+        ],
+        [
+          155,
+          58,
+          176,
+          96
+        ],
+        [
+          176,
+          57,
+          235,
+          102
+        ],
+        [
+          106,
+          117,
+          148,
+          165
+        ],
+        [
+          117,
+          105,
+          139,
+          118
+        ],
+        [
+          117,
+          165,
+          139,
+          180
+        ],
+        [
+          96,
+          128,
+          107,
+          154
+        ],
+        [
+          148,
+          128,
+          159,
+          154
+        ],
+        [
+          24,
+          114,
+          44,
+          184
+        ],
+        [
+          216,
+          127,
+          234,
+          199
+        ]
+      ],
+      "doors": [
+        [
+          128,
+          225,
+          "Sala",
+          33,
+          185
+        ],
+        [
+          128,
+          88,
+          "Quintal",
+          144,
+          195
+        ]
+      ],
+      "items": [
+        [
+          168,
+          144,
+          "Mesa"
+        ],
+        [
+          51,
+          94,
+          "Geladeira"
+        ],
+        [
+          76,
+          94,
+          "Armario"
+        ],
+        [
+          166,
+          107,
+          "Fogao"
+        ],
+        [
+          202,
+          111,
+          "PiaCozinha"
+        ],
+        [
+          180,
+          109,
+          "PanelaCozinha"
+        ],
+        [
+          222,
+          111,
+          "PrateleiraCozinha"
+        ],
+        [
+          207,
+          153,
+          "ArmarioDireito"
+        ],
+        [
+          206,
+          190,
+          "PlantaCozinha"
+        ],
+        [
+          51,
+          155,
+          "BalcaoCozinha"
+        ],
+        [
+          51,
+          126,
+          "VasoCozinha"
+        ]
+      ],
+      "walk_areas": [
+        [
+          25,
+          69,
+          230,
+          226
+        ]
+      ]
+    },
+    "Quintal": {
+      "size": [
+        288,
+        256
+      ],
+      "bounds": [
+        25,
+        60,
+        261,
+        205
+      ],
+      "blocks": [
+        [
+          31,
+          96,
+          39,
+          113
+        ],
+        [
+          73,
+          96,
+          81,
+          113
+        ],
+        [
+          44,
+          96,
+          64,
+          103
+        ],
+        [
+          33,
+          137,
+          78,
+          182
+        ],
+        [
+          218,
+          39,
+          263,
+          85
+        ],
+        [
+          181,
+          80,
+          216,
+          94
+        ],
+        [
+          16,
+          28,
+          271,
+          55
+        ],
+        [
+          16,
+          28,
+          25,
+          230
+        ],
+        [
+          263,
+          28,
+          272,
+          230
+        ],
+        [
+          16,
+          207,
+          271,
+          230
+        ]
+      ],
+      "doors": [
+        [
+          145,
+          212,
+          "Cozinha",
+          128,
+          88
+        ]
+      ],
+      "items": [
+        [
+          198,
+          100,
+          "Bicicletas"
+        ],
+        [
+          88,
+          93,
+          "Balanco"
+        ],
+        [
+          224,
+          166,
+          "Amarelinha"
+        ],
+        [
+          235,
+          94,
+          "Arvore"
+        ],
+        [
+          232,
+          124,
+          "Bola"
+        ],
+        [
+          87,
+          160,
+          "CaixaAreia"
+        ],
+        [
+          57,
+          191,
+          "Baldinho"
+        ],
+        [
+          100,
+          91,
+          "FloresJardim"
+        ],
+        [
+          248,
+          163,
+          "CanteiroDireito"
+        ],
+        [
+          142,
+          62,
+          "Cerca"
+        ],
+        [
+          145,
+          146,
+          "CaminhoPedras"
+        ]
+      ]
+    },
+    "Banheiro": {
+      "size": [
+        256,
+        256
+      ],
+      "bounds": [
+        34,
+        75,
+        219,
+        239
+      ],
+      "blocks": [
+        [
+          21,
+          53,
+          59,
+          154
+        ],
+        [
+          103,
+          75,
+          160,
+          103
+        ],
+        [
+          170,
+          60,
+          202,
+          113
+        ],
+        [
+          204,
+          128,
+          235,
+          192
+        ]
+      ],
+      "doors": [
+        [
+          128,
+          234,
+          "Sala",
+          209,
+          89
+        ]
+      ],
+      "items": [
+        [
+          142,
+          108,
+          "Escovas"
+        ],
+        [
+          185,
+          122,
+          "Espelho"
+        ],
+        [
+          64,
+          137,
+          "Chuveiro"
+        ],
+        [
+          184,
+          123,
+          "PiaBanheiro"
+        ],
+        [
+          77,
+          128,
+          "TapeteBanheiro"
+        ],
+        [
+          118,
+          112,
+          "FrascosBanheiro"
+        ],
+        [
+          194,
+          163,
+          "VasoSanitario"
+        ]
+      ]
+    }
+  },
+  "lines": {
+    "Abertura": [
+      "???: Você demorou.",
+      "Lívia: Eu conheço você?",
+      "???: Você não lembra?",
+      "Objetivo: Explore os cômodos da casa e examine os objetos em busca de pistas."
+    ],
+    "Escovas": [
+      "Uma rosa e uma roxa. A roxa era minha. De quem era a outra?"
+    ],
+    "FotoSala": [
+      "Sou eu e meus pais nessa foto... Espera... Quem é essa do meu lado?"
+    ],
+    "Mesa": [
+      "Quatro lugares. O do pai, o da mãe, o meu… Eu lembro que guardava o lugar do meu lado. Pra quem?"
+    ],
+    "Revelacao": [
+      "Não tinha visto antes, mas tem dois nomes escritos atrás: Lívia e Helena.",
+      "Helena… Agora eu lembro. Você é minha irmã gêmea."
+    ],
+    "Final": [
+      "Helena: Vamos.",
+      "Lívia: Para onde?",
+      "Helena: Você sabe."
+    ],
+    "Camas": [
+      "Não faço ideia de quem dormia aqui"
+    ],
+    "Estudos": [
+      "Eu lembro de fazer o dever aqui. Mas por que a mesa tem dois lugares?"
+    ],
+    "Luminaria": [
+      "Eu deixava essa luz acesa até pegar no sono. No escuro, o quarto parecia bem maior."
+    ],
+    "Urso": [
+      "Eu reconheço esse ursinho. Por um segundo, quase lembrei do nome dele."
+    ],
+    "Desenhos": [
+      "Eu lembro de olhar pra esses desenhos antes de dormir. Da cama, eles pareciam muito mais altos."
+    ],
+    "Relogio": [
+      "Quando eu era pequena, não sabia ver as horas nesse relógio. Agora ele está quebrado. Os ponteiros nem se mexem."
+    ],
+    "CamaPais": [
+      "Essa era a cama dos meus pais."
+    ],
+    "GuardaRoupa": [
+      "As roupas dos meus pais ficavam aqui."
+    ],
+    "CriadoMudo": [
+      "É uma mesinha ao lado da cama."
+    ],
+    "PortaRetrato": [
+      "O rosto dessa menina ao meu lado me parece tão familiar… Por que eu não consigo lembrar do nome dela?"
+    ],
+    "Espelho": [
+      "Eu ficava na ponta dos pés pra me enxergar. Agora consigo ver meu rosto inteiro… e ainda parece estranho."
+    ],
+    "Geladeira": [
+      "Não estou com fome agora."
+    ],
+    "Armario": [
+      "Os copos ficam nesse armário."
+    ],
+    "Bicicletas": [
+      "A rosa era minha. Eu lembro das corridas até o portão… Mas com quem eu corria?"
+    ],
+    "Balanco": [
+      "Eu adorava brincar nesse balanço."
+    ],
+    "Amarelinha": [
+      "Eu gostava de pular amarelinha."
+    ],
+    "Lembrete": [
+      "Agora eu lembrei… Foi nessa casa que eu cresci!",
+      "Preciso olhar de novo aquele porta-retrato no quarto dos meus pais. Acho que já sei quem é a menina da foto."
+    ],
+    "Chuveiro": [
+      "Essa cortina sempre agarrava"
+    ],
+    "CamaRoxa": [
+      "Eu dormia aqui... Espera, por que tem duas camas no meu quarto?"
+    ],
+    "Tapete": [
+      "Esse tapete é bem macio."
+    ],
+    "Despertar": [
+      "Onde eu estou... Espera...",
+      "O que estou fazendo nesse lugar?!",
+      "Acho que devo dar uma olhada na casa."
+    ],
+    "EstanteQuarto": [
+      "Meus livros ainda estão aqui. Alguns parecem guardar capítulos que eu esqueci."
+    ],
+    "LuzRoxa": [
+      "Essa luz iluminava o outro lado do quarto. Eu nunca dormia completamente sozinha."
+    ],
+    "UrsoRoxo": [
+      "Ele continua de guarda no travesseiro. Quem será que ficou esperando?"
+    ],
+    "Tapetinhos": [
+      "Um caminho macio para pés pequenos. Os meus já não cabem nas lembranças."
+    ],
+    "Sofa": [
+      "Esse sofá parece confortável."
+    ],
+    "Poltrona": [
+      "Eu gostava de sentar aqui."
+    ],
+    "MesaCentro": [
+      "É só uma mesa de centro."
+    ],
+    "MesinhaSala": [
+      "Uma mesinha com um porta-retrato."
+    ],
+    "EstanteSala": [
+      "Tem alguns livros e enfeites aqui."
+    ],
+    "EstanteDireita": [
+      "Eu adorava brincar com esse ursinho."
+    ],
+    "PlantaSala": [
+      "Essa planta precisa de água."
+    ],
+    "VasosSala": [
+      "Esses vasinhos são bonitos."
+    ],
+    "JanelaSala": [
+      "Acho melhor não ir lá fora."
+    ],
+    "ComodaPais": [
+      "Minha mãe guardava as coisas dela aqui."
+    ],
+    "PlantaPais": [
+      "Essa planta está bem bonita."
+    ],
+    "FloresPais": [
+      "Eu gostava dessas flores."
+    ],
+    "AbajurPais": [
+      "Esse abajur iluminava o quarto."
+    ],
+    "TapetePais": [
+      "Esse tapete é bem macio."
+    ],
+    "Fogao": [
+      "O fogão está desligado."
+    ],
+    "PiaCozinha": [
+      "Não tem louça para lavar."
+    ],
+    "PanelaCozinha": [
+      "Essa panela está vazia."
+    ],
+    "PrateleiraCozinha": [
+      "As xícaras estão arrumadinhas."
+    ],
+    "ArmarioDireito": [
+      "Será que ainda tem doces aqui?"
+    ],
+    "PlantaCozinha": [
+      "Essa planta precisa de água."
+    ],
+    "BalcaoCozinha": [
+      "É um balcão de madeira."
+    ],
+    "VasoCozinha": [
+      "Eu gostava desse vasinho."
+    ],
+    "Arvore": [
+      "Essa árvore faz uma boa sombra."
+    ],
+    "Bola": [
+      "Eu brincava bastante com essa bola."
+    ],
+    "CaixaAreia": [
+      "Eu fazia castelos nessa areia."
+    ],
+    "Baldinho": [
+      "Esse baldinho era meu."
+    ],
+    "FloresJardim": [
+      "Essas flores são bonitas."
+    ],
+    "CanteiroDireito": [
+      "Melhor não pisar nas flores."
+    ],
+    "Cerca": [
+      "A cerca continua igual."
+    ],
+    "CaminhoPedras": [
+      "Eu gostava de pular essas pedras."
+    ],
+    "PiaBanheiro": [
+      "Eu precisava de ajuda para alcançar a torneira. Crescer não devia parecer tão estranho."
+    ],
+    "VasoSanitario": [
+      "Não estou com vontade agora"
+    ],
+    "ArmarioBanheiro": [
+      "Sabonetes, frascos, miudezas. Tanta coisa guardada em tão pouco espaço."
+    ],
+    "TapeteBanheiro": [
+      "Eu deixava pegadas molhadas aqui. Era impossível esconder que tinha tomado banho."
+    ],
+    "FrascosBanheiro": [
+      "Eu amava esse produto"
+    ],
+    "CorpoCrianca": [
+      "Nossa, estou me sentindo diferente."
+    ]
+  },
+  "entrada_apos_cenario_um": null,
+  "pistas_principais": [
+    "Camas",
+    "FotoSala",
+    "PortaRetrato",
+    "Escovas",
+    "Mesa",
+    "Bicicletas"
+  ],
+  "zonas_interacao": {
+    "PortaRetrato": [
+      [
+        175,
+        44,
+        192,
+        87
+      ]
+    ],
+    "Camas": [
+      [
+        23,
+        57,
+        58,
+        135
+      ]
+    ],
+    "CamaPais": [
+      [
+        103,
+        61,
+        153,
+        139
+      ]
+    ],
+    "Mesa": [
+      [
+        102,
+        112,
+        157,
+        177
+      ]
+    ],
+    "Balanco": [
+      [
+        32,
+        70,
+        82,
+        112
+      ]
+    ],
+    "CamaRoxa": [
+      [
+        198,
+        57,
+        235,
+        135
+      ]
+    ],
+    "Estudos": [
+      [
+        92,
+        84,
+        121,
+        98
+      ],
+      [
+        138,
+        84,
+        165,
+        98
+      ]
+    ],
+    "Tapete": [
+      [
+        124,
+        108,
+        199,
+        178
+      ]
+    ],
+    "Bicicletas": [
+      [
+        178,
+        61,
+        220,
+        94
+      ]
+    ],
+    "EstanteQuarto": [
+      [
+        24,
+        150,
+        41,
+        217
+      ]
+    ],
+    "LuzRoxa": [
+      [
+        177,
+        67,
+        197,
+        90
+      ]
+    ],
+    "UrsoRoxo": [
+      [
+        195,
+        95,
+        203,
+        114
+      ]
+    ],
+    "Tapetinhos": [
+      [
+        59,
+        109,
+        79,
+        140
+      ]
+    ],
+    "Sofa": [
+      [
+        128,
+        162,
+        196,
+        198
+      ]
+    ],
+    "Poltrona": [
+      [
+        89,
+        128,
+        116,
+        151
+      ]
+    ],
+    "MesaCentro": [
+      [
+        139,
+        121,
+        184,
+        151
+      ]
+    ],
+    "MesinhaSala": [
+      [
+        211,
+        133,
+        229,
+        153
+      ]
+    ],
+    "EstanteSala": [
+      [
+        24,
+        94,
+        43,
+        166
+      ]
+    ],
+    "EstanteDireita": [
+      [
+        277,
+        99,
+        296,
+        165
+      ]
+    ],
+    "PlantaSala": [
+      [
+        278,
+        65,
+        292,
+        79
+      ]
+    ],
+    "VasosSala": [
+      [
+        178,
+        62,
+        193,
+        88
+      ]
+    ],
+    "JanelaSala": [
+      [
+        142,
+        218,
+        178,
+        226
+      ]
+    ],
+    "ComodaPais": [
+      [
+        204,
+        99,
+        233,
+        143
+      ]
+    ],
+    "PlantaPais": [
+      [
+        207,
+        183,
+        232,
+        211
+      ]
+    ],
+    "FloresPais": [
+      [
+        154,
+        62,
+        177,
+        93
+      ]
+    ],
+    "AbajurPais": [
+      [
+        82,
+        61,
+        101,
+        91
+      ]
+    ],
+    "TapetePais": [
+      [
+        88,
+        140,
+        101,
+        156
+      ]
+    ],
+    "Fogao": [
+      [
+        155,
+        58,
+        176,
+        96
+      ]
+    ],
+    "PiaCozinha": [
+      [
+        183,
+        69,
+        218,
+        100
+      ]
+    ],
+    "PanelaCozinha": [
+      [
+        176,
+        95,
+        187,
+        105
+      ]
+    ],
+    "PrateleiraCozinha": [
+      [
+        217,
+        57,
+        235,
+        102
+      ]
+    ],
+    "ArmarioDireito": [
+      [
+        216,
+        127,
+        234,
+        173
+      ]
+    ],
+    "PlantaCozinha": [
+      [
+        213,
+        172,
+        235,
+        199
+      ]
+    ],
+    "BalcaoCozinha": [
+      [
+        24,
+        137,
+        44,
+        184
+      ]
+    ],
+    "VasoCozinha": [
+      [
+        24,
+        114,
+        44,
+        137
+      ]
+    ],
+    "Arvore": [
+      [
+        218,
+        39,
+        263,
+        85
+      ]
+    ],
+    "Bola": [
+      [
+        224,
+        104,
+        238,
+        119
+      ]
+    ],
+    "CaixaAreia": [
+      [
+        33,
+        137,
+        78,
+        182
+      ]
+    ],
+    "Baldinho": [
+      [
+        44,
+        177,
+        65,
+        188
+      ]
+    ],
+    "FloresJardim": [
+      [
+        33,
+        70,
+        116,
+        88
+      ]
+    ],
+    "CanteiroDireito": [
+      [
+        249,
+        129,
+        264,
+        192
+      ]
+    ],
+    "Cerca": [
+      [
+        118,
+        29,
+        164,
+        49
+      ]
+    ],
+    "CaminhoPedras": [
+      [
+        135,
+        115,
+        155,
+        204
+      ]
+    ],
+    "Chuveiro": [
+      [
+        39,
+        112,
+        59,
+        155
+      ]
+    ],
+    "PiaBanheiro": [
+      [
+        170,
+        75,
+        202,
+        113
+      ]
+    ],
+    "VasoSanitario": [
+      [
+        204,
+        128,
+        235,
+        192
+      ]
+    ],
+    "TapeteBanheiro": [
+      [
+        62,
+        92,
+        90,
+        135
+      ]
+    ],
+    "FrascosBanheiro": [
+      [
+        110,
+        96,
+        124,
+        103
+      ]
+    ]
+  }
+}

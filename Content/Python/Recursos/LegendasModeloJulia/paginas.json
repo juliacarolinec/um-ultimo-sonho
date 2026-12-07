@@ -1,0 +1,212 @@
+{
+  "Abertura": [
+    "???: Você demorou.",
+    "Lívia: Eu conheço você?",
+    "???: Você não lembra?",
+    "Objetivo: Explore os cômodos da casa e examine os objetos em busca de pistas."
+  ],
+  "Escovas": [
+    "Uma rosa e uma roxa. A roxa era minha. De quem era a outra?"
+  ],
+  "FotoSala": [
+    "Sou eu e meus pais nessa foto... Espera... Quem é essa do meu lado?"
+  ],
+  "Mesa": [
+    "Quatro lugares. O do pai, o da mãe, o meu… Eu lembro que guardava o lugar do meu lado. Pra quem?"
+  ],
+  "Revelacao": [
+    "Não tinha visto antes, mas tem dois nomes escritos atrás: Lívia e Helena.",
+    "Helena… Agora eu lembro. Você é minha irmã gêmea."
+  ],
+  "Final": [
+    "Helena: Vamos.",
+    "Lívia: Para onde?",
+    "Helena: Você sabe."
+  ],
+  "Camas": [
+    "Não faço ideia de quem dormia aqui"
+  ],
+  "Estudos": [
+    "Eu lembro de fazer o dever aqui. Mas por que a mesa tem dois lugares?"
+  ],
+  "Luminaria": [
+    "Eu deixava essa luz acesa até pegar no sono. No escuro, o quarto parecia bem maior."
+  ],
+  "Urso": [
+    "Eu reconheço esse ursinho. Por um segundo, quase lembrei do nome dele."
+  ],
+  "Desenhos": [
+    "Eu lembro de olhar pra esses desenhos antes de dormir. Da cama, eles pareciam muito mais altos."
+  ],
+  "Relogio": [
+    "Quando eu era pequena, não sabia ver as horas nesse relógio. Agora ele está quebrado. Os ponteiros nem se mexem."
+  ],
+  "CamaPais": [
+    "Essa era a cama dos meus pais."
+  ],
+  "GuardaRoupa": [
+    "As roupas dos meus pais ficavam aqui."
+  ],
+  "CriadoMudo": [
+    "É uma mesinha ao lado da cama."
+  ],
+  "PortaRetrato": [
+    "O rosto dessa menina ao meu lado me parece tão familiar… Por que eu não consigo lembrar do nome dela?"
+  ],
+  "Espelho": [
+    "Eu ficava na ponta dos pés pra me enxergar. Agora consigo ver meu rosto inteiro… e ainda parece estranho."
+  ],
+  "Geladeira": [
+    "Não estou com fome agora."
+  ],
+  "Armario": [
+    "Os copos ficam nesse armário."
+  ],
+  "Bicicletas": [
+    "A rosa era minha. Eu lembro das corridas até o portão… Mas com quem eu corria?"
+  ],
+  "Balanco": [
+    "Eu adorava brincar nesse balanço."
+  ],
+  "Amarelinha": [
+    "Eu gostava de pular amarelinha."
+  ],
+  "Lembrete": [
+    "Agora eu lembrei… Foi nessa casa que eu cresci!",
+    "Preciso olhar de novo aquele porta-retrato no quarto dos meus pais. Acho que já sei quem é a menina da foto."
+  ],
+  "Chuveiro": [
+    "Essa cortina sempre agarrava"
+  ],
+  "CamaRoxa": [
+    "Eu dormia aqui... Espera, por que tem duas camas no meu quarto?"
+  ],
+  "Tapete": [
+    "Esse tapete é bem macio."
+  ],
+  "Despertar": [
+    "Onde eu estou... Espera...",
+    "O que estou fazendo nesse lugar?!",
+    "Acho que devo dar uma olhada na casa."
+  ],
+  "EstanteQuarto": [
+    "Meus livros ainda estão aqui. Alguns parecem guardar capítulos que eu esqueci."
+  ],
+  "LuzRoxa": [
+    "Essa luz iluminava o outro lado do quarto. Eu nunca dormia completamente sozinha."
+  ],
+  "UrsoRoxo": [
+    "Ele continua de guarda no travesseiro. Quem será que ficou esperando?"
+  ],
+  "Tapetinhos": [
+    "Um caminho macio para pés pequenos. Os meus já não cabem nas lembranças."
+  ],
+  "Sofa": [
+    "Esse sofá parece confortável."
+  ],
+  "Poltrona": [
+    "Eu gostava de sentar aqui."
+  ],
+  "MesaCentro": [
+    "É só uma mesa de centro."
+  ],
+  "MesinhaSala": [
+    "Uma mesinha com um porta-retrato."
+  ],
+  "EstanteSala": [
+    "Tem alguns livros e enfeites aqui."
+  ],
+  "EstanteDireita": [
+    "Eu adorava brincar com esse ursinho."
+  ],
+  "PlantaSala": [
+    "Essa planta precisa de água."
+  ],
+  "VasosSala": [
+    "Esses vasinhos são bonitos."
+  ],
+  "JanelaSala": [
+    "Acho melhor não ir lá fora."
+  ],
+  "ComodaPais": [
+    "Minha mãe guardava as coisas dela aqui."
+  ],
+  "PlantaPais": [
+    "Essa planta está bem bonita."
+  ],
+  "FloresPais": [
+    "Eu gostava dessas flores."
+  ],
+  "AbajurPais": [
+    "Esse abajur iluminava o quarto."
+  ],
+  "TapetePais": [
+    "Esse tapete é bem macio."
+  ],
+  "Fogao": [
+    "O fogão está desligado."
+  ],
+  "PiaCozinha": [
+    "Não tem louça para lavar."
+  ],
+  "PanelaCozinha": [
+    "Essa panela está vazia."
+  ],
+  "PrateleiraCozinha": [
+    "As xícaras estão arrumadinhas."
+  ],
+  "ArmarioDireito": [
+    "Será que ainda tem doces aqui?"
+  ],
+  "PlantaCozinha": [
+    "Essa planta precisa de água."
+  ],
+  "BalcaoCozinha": [
+    "É um balcão de madeira."
+  ],
+  "VasoCozinha": [
+    "Eu gostava desse vasinho."
+  ],
+  "Arvore": [
+    "Essa árvore faz uma boa sombra."
+  ],
+  "Bola": [
+    "Eu brincava bastante com essa bola."
+  ],
+  "CaixaAreia": [
+    "Eu fazia castelos nessa areia."
+  ],
+  "Baldinho": [
+    "Esse baldinho era meu."
+  ],
+  "FloresJardim": [
+    "Essas flores são bonitas."
+  ],
+  "CanteiroDireito": [
+    "Melhor não pisar nas flores."
+  ],
+  "Cerca": [
+    "A cerca continua igual."
+  ],
+  "CaminhoPedras": [
+    "Eu gostava de pular essas pedras."
+  ],
+  "PiaBanheiro": [
+    "Eu precisava de ajuda para alcançar a torneira. Crescer não devia parecer tão estranho."
+  ],
+  "VasoSanitario": [
+    "Não estou com vontade agora"
+  ],
+  "ArmarioBanheiro": [
+    "Sabonetes, frascos, miudezas. Tanta coisa guardada em tão pouco espaço."
+  ],
+  "TapeteBanheiro": [
+    "Eu deixava pegadas molhadas aqui. Era impossível esconder que tinha tomado banho."
+  ],
+  "FrascosBanheiro": [
+    "Eu amava esse produto"
+  ],
+  "CorpoCrianca": [
+    "Nossa, estou me sentindo diferente."
+  ]
+}

@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Native_T_Despedida_0",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_0"
+  },
+  {
+    "name": "Native_T_Despedida_1",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_1"
+  },
+  {
+    "name": "Native_T_Despedida_10",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_10"
+  },
+  {
+    "name": "Native_T_Despedida_11",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_11"
+  },
+  {
+    "name": "Native_T_Despedida_12",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_12"
+  },
+  {
+    "name": "Native_T_Despedida_13",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_13"
+  },
+  {
+    "name": "Native_T_Despedida_14",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_14"
+  },
+  {
+    "name": "Native_T_Despedida_15",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_15"
+  },
+  {
+    "name": "Native_T_Despedida_16",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_16"
+  },
+  {
+    "name": "Native_T_Despedida_17",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_17"
+  },
+  {
+    "name": "Native_T_Despedida_18",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_18"
+  },
+  {
+    "name": "Native_T_Despedida_19",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_19"
+  },
+  {
+    "name": "Native_T_Despedida_2",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_2"
+  },
+  {
+    "name": "Native_T_Despedida_20",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_20"
+  },
+  {
+    "name": "Native_T_Despedida_21",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_21"
+  },
+  {
+    "name": "Native_T_Despedida_22",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_22"
+  },
+  {
+    "name": "Native_T_Despedida_23",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_23"
+  },
+  {
+    "name": "Native_T_Despedida_24",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_24"
+  },
+  {
+    "name": "Native_T_Despedida_25",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_25"
+  },
+  {
+    "name": "Native_T_Despedida_26",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_26"
+  },
+  {
+    "name": "Native_T_Despedida_27",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_27"
+  },
+  {
+    "name": "Native_T_Despedida_28",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_28"
+  },
+  {
+    "name": "Native_T_Despedida_29",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_29"
+  },
+  {
+    "name": "Native_T_Despedida_3",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_3"
+  },
+  {
+    "name": "Native_T_Despedida_30",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_30"
+  },
+  {
+    "name": "Native_T_Despedida_31",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_31"
+  },
+  {
+    "name": "Native_T_Despedida_32",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_32"
+  },
+  {
+    "name": "Native_T_Despedida_33",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_33"
+  },
+  {
+    "name": "Native_T_Despedida_34",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_34"
+  },
+  {
+    "name": "Native_T_Despedida_35",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_35"
+  },
+  {
+    "name": "Native_T_Despedida_36",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_36"
+  },
+  {
+    "name": "Native_T_Despedida_37",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_37"
+  },
+  {
+    "name": "Native_T_Despedida_38",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_38"
+  },
+  {
+    "name": "Native_T_Despedida_39",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_39"
+  },
+  {
+    "name": "Native_T_Despedida_4",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_4"
+  },
+  {
+    "name": "Native_T_Despedida_40",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_40"
+  },
+  {
+    "name": "Native_T_Despedida_41",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_41"
+  },
+  {
+    "name": "Native_T_Despedida_42",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_42"
+  },
+  {
+    "name": "Native_T_Despedida_43",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_43"
+  },
+  {
+    "name": "Native_T_Despedida_44",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_44"
+  },
+  {
+    "name": "Native_T_Despedida_45",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_45"
+  },
+  {
+    "name": "Native_T_Despedida_46",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_46"
+  },
+  {
+    "name": "Native_T_Despedida_47",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_47"
+  },
+  {
+    "name": "Native_T_Despedida_48",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_48"
+  },
+  {
+    "name": "Native_T_Despedida_49",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_49"
+  },
+  {
+    "name": "Native_T_Despedida_5",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_5"
+  },
+  {
+    "name": "Native_T_Despedida_50",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_50"
+  },
+  {
+    "name": "Native_T_Despedida_51",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_51"
+  },
+  {
+    "name": "Native_T_Despedida_6",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_6"
+  },
+  {
+    "name": "Native_T_Despedida_7",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_7"
+  },
+  {
+    "name": "Native_T_Despedida_8",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_8"
+  },
+  {
+    "name": "Native_T_Despedida_9",
+    "target_texture": "/Game/Floresta/Despedida/Falas/T_Despedida_9"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_0",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_0"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_1",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_1"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_10",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_10"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_11",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_11"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_12",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_12"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_13",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_13"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_14",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_14"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_15",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_15"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_16",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_16"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_17",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_17"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_18",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_18"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_19",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_19"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_2",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_2"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_20",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_20"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_21",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_21"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_22",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_22"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_23",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_23"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_24",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_24"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_25",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_25"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_26",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_26"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_27",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_27"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_28",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_28"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_29",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_29"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_3",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_3"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_30",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_30"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_31",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_31"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_32",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_32"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_4",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_4"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_5",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_5"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_6",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_6"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_7",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_7"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_8",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_8"
+  },
+  {
+    "name": "Native_T_Ponte_Conversa_9",
+    "target_texture": "/Game/Floresta/Falas/T_Ponte_Conversa_9"
+  },
+  {
+    "name": "Native_T_Trilha_Aviso_0",
+    "target_texture": "/Game/Floresta/Falas/T_Trilha_Aviso_0"
+  },
+  {
+    "name": "Native_T_Trilha_Inicio_0",
+    "target_texture": "/Game/Floresta/Falas/T_Trilha_Inicio_0"
+  },
+  {
+    "name": "Native_T_Trilha_Roteiro_0",
+    "target_texture": "/Game/Floresta/Falas/T_Trilha_Roteiro_0"
+  },
+  {
+    "name": "Native_T_Trilha_Roteiro_1",
+    "target_texture": "/Game/Floresta/Falas/T_Trilha_Roteiro_1"
+  },
+  {
+    "name": "Native_T_Trilha_Roteiro_2",
+    "target_texture": "/Game/Floresta/Falas/T_Trilha_Roteiro_2"
+  },
+  {
+    "name": "Native_T_Trilha_Roteiro_3",
+    "target_texture": "/Game/Floresta/Falas/T_Trilha_Roteiro_3"
+  }
+]

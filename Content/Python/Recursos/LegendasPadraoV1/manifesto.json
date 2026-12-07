@@ -1,0 +1,483 @@
+[
+  {
+    "key": "Abertura",
+    "index": 0,
+    "name": "Fala_Abertura_0",
+    "text": "???: Você demorou."
+  },
+  {
+    "key": "Abertura",
+    "index": 1,
+    "name": "Fala_Abertura_1",
+    "text": "Lívia: Eu conheço você?"
+  },
+  {
+    "key": "Abertura",
+    "index": 2,
+    "name": "Fala_Abertura_2",
+    "text": "???: Você não lembra?"
+  },
+  {
+    "key": "Abertura",
+    "index": 3,
+    "name": "Fala_Abertura_3",
+    "text": "Objetivo: Explore os cômodos da casa e examine os objetos em busca de pistas."
+  },
+  {
+    "key": "Escovas",
+    "index": 0,
+    "name": "Fala_Escovas_0",
+    "text": "Uma rosa e uma roxa. A roxa era minha. De quem era a outra?"
+  },
+  {
+    "key": "FotoSala",
+    "index": 0,
+    "name": "Fala_FotoSala_0",
+    "text": "Sou eu e meus pais nessa foto... Espera... Quem é essa do meu lado?"
+  },
+  {
+    "key": "Mesa",
+    "index": 0,
+    "name": "Fala_Mesa_0",
+    "text": "Quatro lugares. O do pai, o da mãe, o meu… Eu lembro que guardava o lugar do meu lado. Pra quem?"
+  },
+  {
+    "key": "Revelacao",
+    "index": 0,
+    "name": "Fala_Revelacao_0",
+    "text": "Não tinha visto antes, mas tem dois nomes escritos atrás: Lívia e Helena."
+  },
+  {
+    "key": "Revelacao",
+    "index": 1,
+    "name": "Fala_Revelacao_1",
+    "text": "Helena… Agora eu lembro. Você é minha irmã gêmea."
+  },
+  {
+    "key": "Final",
+    "index": 0,
+    "name": "Fala_Final_0",
+    "text": "Helena: Vamos."
+  },
+  {
+    "key": "Final",
+    "index": 1,
+    "name": "Fala_Final_1",
+    "text": "Lívia: Para onde?"
+  },
+  {
+    "key": "Final",
+    "index": 2,
+    "name": "Fala_Final_2",
+    "text": "Helena: Você sabe."
+  },
+  {
+    "key": "Camas",
+    "index": 0,
+    "name": "Fala_Camas_0",
+    "text": "Não faço ideia de quem dormia aqui"
+  },
+  {
+    "key": "Estudos",
+    "index": 0,
+    "name": "Fala_Estudos_0",
+    "text": "Eu lembro de fazer o dever aqui. Mas por que a mesa tem dois lugares?"
+  },
+  {
+    "key": "Luminaria",
+    "index": 0,
+    "name": "Fala_Luminaria_0",
+    "text": "Eu deixava essa luz acesa até pegar no sono. No escuro, o quarto parecia bem maior."
+  },
+  {
+    "key": "Urso",
+    "index": 0,
+    "name": "Fala_Urso_0",
+    "text": "Eu reconheço esse ursinho. Por um segundo, quase lembrei do nome dele."
+  },
+  {
+    "key": "Desenhos",
+    "index": 0,
+    "name": "Fala_Desenhos_0",
+    "text": "Eu lembro de olhar pra esses desenhos antes de dormir. Da cama, eles pareciam muito mais altos."
+  },
+  {
+    "key": "Relogio",
+    "index": 0,
+    "name": "Fala_Relogio_0",
+    "text": "Quando eu era pequena, não sabia ver as horas nesse relógio. Agora ele está quebrado. Os ponteiros nem se mexem."
+  },
+  {
+    "key": "CamaPais",
+    "index": 0,
+    "name": "Fala_CamaPais_0",
+    "text": "Essa era a cama dos meus pais."
+  },
+  {
+    "key": "GuardaRoupa",
+    "index": 0,
+    "name": "Fala_GuardaRoupa_0",
+    "text": "As roupas dos meus pais ficavam aqui."
+  },
+  {
+    "key": "CriadoMudo",
+    "index": 0,
+    "name": "Fala_CriadoMudo_0",
+    "text": "É uma mesinha ao lado da cama."
+  },
+  {
+    "key": "PortaRetrato",
+    "index": 0,
+    "name": "Fala_PortaRetrato_0",
+    "text": "O rosto dessa menina ao meu lado me parece tão familiar… Por que eu não consigo lembrar do nome dela?"
+  },
+  {
+    "key": "Espelho",
+    "index": 0,
+    "name": "Fala_Espelho_0",
+    "text": "Eu ficava na ponta dos pés pra me enxergar. Agora consigo ver meu rosto inteiro… e ainda parece estranho."
+  },
+  {
+    "key": "Geladeira",
+    "index": 0,
+    "name": "Fala_Geladeira_0",
+    "text": "Não estou com fome agora."
+  },
+  {
+    "key": "Armario",
+    "index": 0,
+    "name": "Fala_Armario_0",
+    "text": "Os copos ficam nesse armário."
+  },
+  {
+    "key": "Bicicletas",
+    "index": 0,
+    "name": "Fala_Bicicletas_0",
+    "text": "A rosa era minha. Eu lembro das corridas até o portão… Mas com quem eu corria?"
+  },
+  {
+    "key": "Balanco",
+    "index": 0,
+    "name": "Fala_Balanco_0",
+    "text": "Eu adorava brincar nesse balanço."
+  },
+  {
+    "key": "Amarelinha",
+    "index": 0,
+    "name": "Fala_Amarelinha_0",
+    "text": "Eu gostava de pular amarelinha."
+  },
+  {
+    "key": "Lembrete",
+    "index": 0,
+    "name": "Fala_Lembrete_0",
+    "text": "Agora eu lembrei… Foi nessa casa que eu cresci!"
+  },
+  {
+    "key": "Lembrete",
+    "index": 1,
+    "name": "Fala_Lembrete_1",
+    "text": "Preciso olhar de novo aquele porta-retrato no quarto dos meus pais. Acho que já sei quem é a menina da foto."
+  },
+  {
+    "key": "Chuveiro",
+    "index": 0,
+    "name": "Fala_Chuveiro_0",
+    "text": "Essa cortina sempre agarrava"
+  },
+  {
+    "key": "CamaRoxa",
+    "index": 0,
+    "name": "Fala_CamaRoxa_0",
+    "text": "Eu dormia aqui... Espera, por que tem duas camas no meu quarto?"
+  },
+  {
+    "key": "Tapete",
+    "index": 0,
+    "name": "Fala_Tapete_0",
+    "text": "Esse tapete é bem macio."
+  },
+  {
+    "key": "Despertar",
+    "index": 0,
+    "name": "Fala_Despertar_0",
+    "text": "Onde eu estou... Espera..."
+  },
+  {
+    "key": "Despertar",
+    "index": 1,
+    "name": "Fala_Despertar_1",
+    "text": "O que estou fazendo nesse lugar?!"
+  },
+  {
+    "key": "Despertar",
+    "index": 2,
+    "name": "Fala_Despertar_2",
+    "text": "Acho que devo dar uma olhada na casa."
+  },
+  {
+    "key": "EstanteQuarto",
+    "index": 0,
+    "name": "Fala_EstanteQuarto_0",
+    "text": "Meus livros ainda estão aqui. Alguns parecem guardar capítulos que eu esqueci."
+  },
+  {
+    "key": "LuzRoxa",
+    "index": 0,
+    "name": "Fala_LuzRoxa_0",
+    "text": "Essa luz iluminava o outro lado do quarto. Eu nunca dormia completamente sozinha."
+  },
+  {
+    "key": "UrsoRoxo",
+    "index": 0,
+    "name": "Fala_UrsoRoxo_0",
+    "text": "Ele continua de guarda no travesseiro. Quem será que ficou esperando?"
+  },
+  {
+    "key": "Tapetinhos",
+    "index": 0,
+    "name": "Fala_Tapetinhos_0",
+    "text": "Um caminho macio para pés pequenos. Os meus já não cabem nas lembranças."
+  },
+  {
+    "key": "Sofa",
+    "index": 0,
+    "name": "Fala_Sofa_0",
+    "text": "Esse sofá parece confortável."
+  },
+  {
+    "key": "Poltrona",
+    "index": 0,
+    "name": "Fala_Poltrona_0",
+    "text": "Eu gostava de sentar aqui."
+  },
+  {
+    "key": "MesaCentro",
+    "index": 0,
+    "name": "Fala_MesaCentro_0",
+    "text": "É só uma mesa de centro."
+  },
+  {
+    "key": "MesinhaSala",
+    "index": 0,
+    "name": "Fala_MesinhaSala_0",
+    "text": "Uma mesinha com um porta-retrato."
+  },
+  {
+    "key": "EstanteSala",
+    "index": 0,
+    "name": "Fala_EstanteSala_0",
+    "text": "Tem alguns livros e enfeites aqui."
+  },
+  {
+    "key": "EstanteDireita",
+    "index": 0,
+    "name": "Fala_EstanteDireita_0",
+    "text": "Eu adorava brincar com esse ursinho."
+  },
+  {
+    "key": "PlantaSala",
+    "index": 0,
+    "name": "Fala_PlantaSala_0",
+    "text": "Essa planta precisa de água."
+  },
+  {
+    "key": "VasosSala",
+    "index": 0,
+    "name": "Fala_VasosSala_0",
+    "text": "Esses vasinhos são bonitos."
+  },
+  {
+    "key": "JanelaSala",
+    "index": 0,
+    "name": "Fala_JanelaSala_0",
+    "text": "Acho melhor não ir lá fora."
+  },
+  {
+    "key": "ComodaPais",
+    "index": 0,
+    "name": "Fala_ComodaPais_0",
+    "text": "Minha mãe guardava as coisas dela aqui."
+  },
+  {
+    "key": "PlantaPais",
+    "index": 0,
+    "name": "Fala_PlantaPais_0",
+    "text": "Essa planta está bem bonita."
+  },
+  {
+    "key": "FloresPais",
+    "index": 0,
+    "name": "Fala_FloresPais_0",
+    "text": "Eu gostava dessas flores."
+  },
+  {
+    "key": "AbajurPais",
+    "index": 0,
+    "name": "Fala_AbajurPais_0",
+    "text": "Esse abajur iluminava o quarto."
+  },
+  {
+    "key": "TapetePais",
+    "index": 0,
+    "name": "Fala_TapetePais_0",
+    "text": "Esse tapete é bem macio."
+  },
+  {
+    "key": "Fogao",
+    "index": 0,
+    "name": "Fala_Fogao_0",
+    "text": "O fogão está desligado."
+  },
+  {
+    "key": "PiaCozinha",
+    "index": 0,
+    "name": "Fala_PiaCozinha_0",
+    "text": "Não tem louça para lavar."
+  },
+  {
+    "key": "PanelaCozinha",
+    "index": 0,
+    "name": "Fala_PanelaCozinha_0",
+    "text": "Essa panela está vazia."
+  },
+  {
+    "key": "PrateleiraCozinha",
+    "index": 0,
+    "name": "Fala_PrateleiraCozinha_0",
+    "text": "As xícaras estão arrumadinhas."
+  },
+  {
+    "key": "ArmarioDireito",
+    "index": 0,
+    "name": "Fala_ArmarioDireito_0",
+    "text": "Será que ainda tem doces aqui?"
+  },
+  {
+    "key": "PlantaCozinha",
+    "index": 0,
+    "name": "Fala_PlantaCozinha_0",
+    "text": "Essa planta precisa de água."
+  },
+  {
+    "key": "BalcaoCozinha",
+    "index": 0,
+    "name": "Fala_BalcaoCozinha_0",
+    "text": "É um balcão de madeira."
+  },
+  {
+    "key": "VasoCozinha",
+    "index": 0,
+    "name": "Fala_VasoCozinha_0",
+    "text": "Eu gostava desse vasinho."
+  },
+  {
+    "key": "Arvore",
+    "index": 0,
+    "name": "Fala_Arvore_0",
+    "text": "Essa árvore faz uma boa sombra."
+  },
+  {
+    "key": "Bola",
+    "index": 0,
+    "name": "Fala_Bola_0",
+    "text": "Eu brincava bastante com essa bola."
+  },
+  {
+    "key": "CaixaAreia",
+    "index": 0,
+    "name": "Fala_CaixaAreia_0",
+    "text": "Eu fazia castelos nessa areia."
+  },
+  {
+    "key": "Baldinho",
+    "index": 0,
+    "name": "Fala_Baldinho_0",
+    "text": "Esse baldinho era meu."
+  },
+  {
+    "key": "FloresJardim",
+    "index": 0,
+    "name": "Fala_FloresJardim_0",
+    "text": "Essas flores são bonitas."
+  },
+  {
+    "key": "CanteiroDireito",
+    "index": 0,
+    "name": "Fala_CanteiroDireito_0",
+    "text": "Melhor não pisar nas flores."
+  },
+  {
+    "key": "Cerca",
+    "index": 0,
+    "name": "Fala_Cerca_0",
+    "text": "A cerca continua igual."
+  },
+  {
+    "key": "CaminhoPedras",
+    "index": 0,
+    "name": "Fala_CaminhoPedras_0",
+    "text": "Eu gostava de pular essas pedras."
+  },
+  {
+    "key": "PiaBanheiro",
+    "index": 0,
+    "name": "Fala_PiaBanheiro_0",
+    "text": "Eu precisava de ajuda para alcançar a torneira. Crescer não devia parecer tão estranho."
+  },
+  {
+    "key": "VasoSanitario",
+    "index": 0,
+    "name": "Fala_VasoSanitario_0",
+    "text": "Não estou com vontade agora"
+  },
+  {
+    "key": "ArmarioBanheiro",
+    "index": 0,
+    "name": "Fala_ArmarioBanheiro_0",
+    "text": "Sabonetes, frascos, miudezas. Tanta coisa guardada em tão pouco espaço."
+  },
+  {
+    "key": "TapeteBanheiro",
+    "index": 0,
+    "name": "Fala_TapeteBanheiro_0",
+    "text": "Eu deixava pegadas molhadas aqui. Era impossível esconder que tinha tomado banho."
+  },
+  {
+    "key": "FrascosBanheiro",
+    "index": 0,
+    "name": "Fala_FrascosBanheiro_0",
+    "text": "Eu amava esse produto"
+  },
+  {
+    "key": "CorpoCrianca",
+    "index": 0,
+    "name": "Fala_CorpoCrianca_0",
+    "text": "Nossa, estou me sentindo diferente."
+  },
+  {
+    "name": "Trilha_Roteiro_2",
+    "text": "Então fica aí! Eu vou sozinha!",
+    "reference": "Trilha_Roteiro_2"
+  },
+  {
+    "name": "Trilha_Inicio_0",
+    "text": "Eu preciso encontrar a Helena.",
+    "reference": "Trilha_Inicio_0"
+  },
+  {
+    "name": "Trilha_Roteiro_3",
+    "text": "Não... Foi isso que você disse naquela noite.",
+    "reference": "Trilha_Roteiro_3"
+  },
+  {
+    "name": "Trilha_Roteiro_0",
+    "text": "Helena...?",
+    "reference": "Trilha_Roteiro_0"
+  },
+  {
+    "name": "Trilha_Roteiro_1",
+    "text": "Eu conheço esse caminho...",
+    "reference": "Trilha_Roteiro_1"
+  }
+]

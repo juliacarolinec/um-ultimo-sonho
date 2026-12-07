@@ -1,0 +1,171 @@
+{
+  "Ponte": [
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Ponte_00",
+      "text": "Helena! Não atravessa!"
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Ponte_01",
+      "text": "Ela já está quebrada…"
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Ponte_02",
+      "text": "Eu ia buscar flores para você como pedido de desculpas."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Ponte_03",
+      "text": "Eu ouvi um barulho e, quando cheguei, você estava se segurando na beirada…"
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Ponte_04",
+      "text": "E você segurou a minha mão."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Ponte_05",
+      "text": "Eu prometi não soltar. Mas meus dedos escorregavam… E aquela correnteza..."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Ponte_06",
+      "text": "A minha mão escapou. Você não escolheu me soltar."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Ponte_07",
+      "text": "Eu gritei por ajuda. Fui buscar alguém… Mas já era tarde."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Ponte_08",
+      "text": "Se a gente não tivesse brigado…"
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Ponte_09",
+      "text": "Vamos sair daqui. Esse lugar ainda machuca você."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Ponte_10",
+      "text": "Espera… Eu tenho tanta coisa para te dizer."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Ponte_11",
+      "text": "Eu estou ouvindo."
+    }
+  ],
+  "Despedida": [
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_00",
+      "text": "Você ainda está com medo?"
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_01",
+      "text": "Eu volto aqui há anos, tentando mudar aquela noite e fazer tudo ser diferente."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_02",
+      "text": "Mas a gente viveu tanta coisa antes daquela noite. Lembra daquele bolo?"
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_03",
+      "text": "Você raspou a parte queimada e disse que era chocolate… Eu tinha esquecido como era lembrar de você e rir."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_04",
+      "text": "Pode rir. Eu gostava de ouvir você rindo."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_05",
+      "text": "Às vezes, quando eu ficava bem, parecia que estava esquecendo você."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_06",
+      "text": "Você ainda lembra onde eu escondia a sua mochila?"
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_07",
+      "text": "Debaixo da sua cama. Sempre no mesmo lugar."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_08",
+      "text": "Então acho que você não esqueceu tanta coisa assim."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_09",
+      "text": "Mas eu continuo pensando… Se eu tivesse segurado mais forte…"
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_10",
+      "text": "Você fez o que conseguiu. A ponte caiu, Lívia. Não foi culpa de ninguém."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_11",
+      "text": "Eu queria ter conseguido trazer você para casa."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_12",
+      "text": "Eu sei. Nunca achei que você tivesse me abandonado."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_13",
+      "text": "Eu sinto tanto a sua falta…"
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_14",
+      "text": "Eu também sinto a sua falta, mas ainda quero que você tenha dias bons mesmo sem mim."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_15",
+      "text": "Acho que eu podia começar arrumando aquela foto nossa na sala."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_16",
+      "text": "Aquela em que você está fazendo careta?"
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_17",
+      "text": "Você também estava!"
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_18",
+      "text": "Então deixa ela onde dê para ver nós duas."
+    },
+    {
+      "speaker": "Lívia",
+      "name": "Roteiro_Despedida_19",
+      "text": "Tá… Boa noite, Helena."
+    },
+    {
+      "speaker": "Helena",
+      "name": "Roteiro_Despedida_20",
+      "text": "Boa noite, Lívia."
+    }
+  ]
+}
